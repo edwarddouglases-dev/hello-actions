@@ -1,7 +1,3 @@
-from calc import vat
-
-def test_vat():
-    assert vat(100) == 120.0
-
-def test_zero_rate():
-    assert vat(50, rate=0) == 50
+def vat(price, rate=0.2):
+    """Price including VAT."""
+    return round(price * (1 + rate), 2)
